@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/showcase.png" alt="Captura real de M.A.D.R.A en dispositivo Apple" width="100%" />
+</p>
+
 # 🕸️ M.A.D.R.A. — Motor de Análisis de Dependencia y Ruta de Ataque
 
 <div align="center">
